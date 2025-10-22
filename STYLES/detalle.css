@@ -1,0 +1,96 @@
+
+.job-detail {
+  margin-top: 6rem;
+  color: var(--color-light);
+  padding-bottom: 4rem;
+}
+
+
+.breadcrumb {
+  color: var(--color-gray);
+  font-size: 0.9rem;
+  margin-bottom: 1.5rem;
+}
+
+
+.header-job {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1e293b;
+  padding: 2rem;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+}
+
+.header-job h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+}
+
+.header-job .company {
+  color: var(--color-gray);
+  font-size: 1rem;
+}
+
+.btn-primary.large {
+  padding: 0.8rem 2rem;
+  font-size: 1rem;
+  border-radius: 10px;
+}
+
+.section {
+  margin-bottom: 2.5rem;
+}
+
+.section h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid #334155;
+  padding-bottom: 0.5rem;
+}
+
+.section p {
+  color: #cbd5e1;
+  line-height: 1.6;
+}
+
+ul {
+  list-style: none;
+  margin-top: 1rem;
+  padding-left: 1rem;
+}
+
+ul li {
+  position: relative;
+  margin-bottom: 0.6rem;
+  color: #cbd5e1;
+  padding-left: 1.5rem;
+}
+
+ul li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: var(--color-primary);
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .header-job {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .header-job h2 {
+    font-size: 1.7rem;
+  }
+
+  .btn-primary.large {
+    width: 100%;
+    text-align: center;
+  }
+}
